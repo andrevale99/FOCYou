@@ -8,11 +8,11 @@ CMSIS = Drivers/CMSIS
 CPU   = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard
 
 DEFS  = -DSTM32F411xE -DHSE_VALUE=25000000U
-FREERTOS = FreeRTOS/Source
+FREERTOS = src/FreeRTOS/Source
 PORT     = $(FREERTOS)/portable/GCC/ARM_CM4F
-LIB     = lib
-DRIVERS = src/drivers
-INCLUDES = include/
+LIB      = lib
+DRIVERS  = src/drivers
+INCLUDES = include
 
 # diretórios que contêm .c ou .h dentro de lib/ e src/drivers/
 LIB_DIRS = $(sort $(dir $(wildcard $(LIB)/*/*.h $(LIB)/*/*.c $(LIB)/*/*/*.h $(LIB)/*/*/*.c)))
@@ -22,7 +22,7 @@ INCS  = -I$(CMSIS)/Core/Include -I$(CMSIS)/Device/ST/STM32F4xx/Include -Isrc \
         -I$(FREERTOS)/include -I$(PORT) \
         -I$(LIB) -I$(DRIVERS) \
         $(addprefix -I,$(LIB_DIRS)) $(addprefix -I,$(DRV_DIRS)) \
-		-Iinclude/
+        -I$(INCLUDES)
 
 CFLAGS  = $(CPU) $(DEFS) $(INCS) -O2 -g3 -Wall -ffunction-sections -fdata-sections -MMD -MP
 LDFLAGS = $(CPU) -TSTM32F411XE_FLASH.ld --specs=nano.specs --specs=nosys.specs \
