@@ -3,3 +3,4 @@ __pycache__/
 .ipynb_checkpoints/
 *.out
 *.pdf
+kicad/drv8303PCB/.history
