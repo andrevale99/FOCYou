@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -242,7 +242,13 @@
       "mpn": "",
       "sch_revision": ""
     },
-    "layer_pairs": [],
+    "layer_pairs": [
+      {
+        "bottomLayer": 2,
+        "enabled": true,
+        "topLayer": 0
+      }
+    ],
     "layer_presets": [],
     "viewports": []
   },
@@ -663,7 +669,7 @@
         "uuid": "4c7a03ec-88d6-4539-b763-a1ce2e9b4c07"
       }
     ],
-    "used_designators": "R_nFAULT1,J1,R1-2,#PWR1-2,DRV1",
+    "used_designators": "GPIO\\-RPT1,R_nOCTW1,conn\\-rpt1,GPIO\\-REPORTS\\-CONN1,R_nFAULT1,J1,R_DTC1,R1-2,#PWR1-2,DRV1",
     "variants": []
   },
   "sheets": [
