@@ -669,7 +669,7 @@
         "uuid": "4c7a03ec-88d6-4539-b763-a1ce2e9b4c07"
       }
     ],
-    "used_designators": "GPIO\\-RPT1,R_nOCTW1,conn\\-rpt1,GPIO\\-REPORTS\\-CONN1,R_nFAULT1,J1,R_DTC1,R1-2,#PWR1-2,DRV1",
+    "used_designators": "c\\-pgnd\\-to\\-gnd1,R_nOCTW1,R1-2,r\\-octw1,GPIO\\-RPT1,c\\-gvdd1,c\\-cpx1,R_nFAULT1,J1,r\\-dtc1,conn\\-rpt1,c\\-s3,#PWR1-9,connSPI1,r\\-fault1,GPIO\\-REPORTS\\-CONN1,R_DTC1,pwm1,gpios1,DRV1,C1-2",
     "variants": []
   },
   "sheets": [
