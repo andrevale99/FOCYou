@@ -669,7 +669,7 @@
         "uuid": "4c7a03ec-88d6-4539-b763-a1ce2e9b4c07"
       }
     ],
-    "used_designators": "c\\-pgnd\\-to\\-gnd1,R_nOCTW1,R1-2,r\\-octw1,GPIO\\-RPT1,c\\-gvdd1,c\\-cpx1,R_nFAULT1,J1,r\\-dtc1,conn\\-rpt1,c\\-s3,#PWR1-9,connSPI1,r\\-fault1,GPIO\\-REPORTS\\-CONN1,R_DTC1,pwm1,gpios1,DRV1,C1-2",
+    "used_designators": "WL1,WH1,VL1,VH1,conn\\-spi1,conn\\-adc1,c\\-dvdd1,c\\-avdd1,R_nOCTW1,GPIO\\-REPORTS\\-CONN1,R_DTC1,Q1,c\\-pgnd\\-to\\-gnd1-2,#PWR1-16,c\\-pvdd\\-gnd4-5,gpios1,D1,UH1,R_nFAULT1,connSPI1,c\\-pvdd3,r\\-pvdd\\-sense2,PVDD1-2,conn\\-rpt1,r\\-dtc1,c\\-cpx1,J1-3,pwm1,r\\-fault1,UL1,r\\-pvdd\\-gnd1,C1-2,GPIO\\-RPT1,c\\-s3,c\\-gvdd1,DRV1,R1-2,r\\-octw1",
     "variants": []
   },
   "sheets": [
