@@ -172,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -475,6 +478,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -524,8 +528,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -669,13 +673,21 @@
         "uuid": "4c7a03ec-88d6-4539-b763-a1ce2e9b4c07"
       }
     ],
-    "used_designators": "WL1,WH1,VL1,VH1,conn\\-spi1,conn\\-adc1,c\\-dvdd1,c\\-avdd1,R_nOCTW1,GPIO\\-REPORTS\\-CONN1,R_DTC1,Q1,c\\-pgnd\\-to\\-gnd1-2,#PWR1-16,c\\-pvdd\\-gnd4-5,gpios1,D1,UH1,R_nFAULT1,connSPI1,c\\-pvdd3,r\\-pvdd\\-sense2,PVDD1-2,conn\\-rpt1,r\\-dtc1,c\\-cpx1,J1-3,pwm1,r\\-fault1,UL1,r\\-pvdd\\-gnd1,C1-2,GPIO\\-RPT1,c\\-s3,c\\-gvdd1,DRV1,R1-2,r\\-octw1",
+    "used_designators": "#PWR1-19,C1-3,D1,DRV1,GPIO\\-REPORTS\\-CONN1,GPIO\\-RPT1,J1-3,PVDD1-2,Q1,R1-2,R_DTC1,R_nFAULT1,R_nOCTW1,U1,UH1,UL1,V1,VDD1,VH1,VL1,W1,WH1,WL1,c\\-avdd1,c\\-cpx1,c\\-dvdd1,c\\-gvdd1,c\\-pgnd\\-to\\-gnd1-2,c\\-pvdd3,c\\-pvdd\\-gnd4-5,c\\-s1-3,conn\\-adc1,conn\\-rpt1,conn\\-spi1,connSPI1,gpios1,pwm1,r\\-dtc1,r\\-fault1,r\\-gha1,r\\-ghb1,r\\-ghc1,r\\-gla1,r\\-glb1,r\\-glc1,r\\-octw1,r\\-pvdd\\-gnd1,r\\-pvdd\\-sense2-3,r\\-s1-2",
     "variants": []
   },
   "sheets": [
     [
       "4c7a03ec-88d6-4539-b763-a1ce2e9b4c07",
       "drv8303PCB"
+    ],
+    [
+      "ce5fc66c-40b6-4304-9072-fc497c1c2977",
+      "Conectores"
+    ],
+    [
+      "5f54adb8-83d7-4b86-8b1f-6b9e166a58c0",
+      "Mosfets"
     ]
   ],
   "text_variables": {},
