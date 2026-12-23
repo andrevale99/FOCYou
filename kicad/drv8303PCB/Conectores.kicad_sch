@@ -2004,6 +2004,18 @@
 		(uuid "a70bf91d-7600-44e0-bd1e-48f5c4ca72a4")
 	)
 	(rectangle
+		(start 74.93 44.45)
+		(end 127 73.66)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aa10552d-83d2-45c8-a9b0-f8436f74f7b7")
+	)
+	(rectangle
 		(start 15.24 119.38)
 		(end 43.18 152.4)
 		(stroke
@@ -2047,6 +2059,16 @@
 			)
 		)
 		(uuid "0fa631eb-8265-47fd-ac88-c056a7c3aca5")
+	)
+	(text "SENSES"
+		(exclude_from_sim no)
+		(at 98.806 51.054 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "63228e2d-74cd-4b34-90ba-3a4f4e3a539f")
 	)
 	(text "GPIO"
 		(exclude_from_sim no)
@@ -2160,7 +2182,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 142.24) (xy 25.4 142.24)
+			(xy 25.4 142.24) (xy 30.48 142.24)
 		)
 		(stroke
 			(width 0)
@@ -2187,6 +2209,16 @@
 			(type default)
 		)
 		(uuid "1523b037-92c5-4531-9cbc-0cbeb460fc24")
+	)
+	(wire
+		(pts
+			(xy 86.36 60.96) (xy 97.79 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "164792fe-8b93-4996-b18c-f55d48fe387b")
 	)
 	(wire
 		(pts
@@ -2390,16 +2422,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 143.51) (xy 27.94 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "768c15cd-2893-4adb-823d-4d50828d441e")
-	)
-	(wire
-		(pts
 			(xy 190.5 30.48) (xy 200.66 30.48)
 		)
 		(stroke
@@ -2447,6 +2469,16 @@
 			(type default)
 		)
 		(uuid "8e836c7c-de48-4609-b077-9ed100c6375f")
+	)
+	(wire
+		(pts
+			(xy 86.36 63.5) (xy 97.79 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91a9ad58-1e7d-4941-9e7b-59cd799d98fa")
 	)
 	(wire
 		(pts
@@ -2500,6 +2532,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 66.04) (xy 97.79 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a73b9239-6aac-4631-aa34-d8a2181d274e")
+	)
+	(wire
+		(pts
 			(xy 48.26 63.5) (xy 48.26 69.85)
 		)
 		(stroke
@@ -2540,13 +2582,13 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 143.51) (xy 27.94 143.51)
+			(xy 86.36 68.58) (xy 97.79 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b9d505e2-bca4-4d89-90e9-0d3805ae65c2")
+		(uuid "bd89e9a0-f81c-4c87-a20e-907861921456")
 	)
 	(wire
 		(pts
@@ -2770,7 +2812,7 @@
 	)
 	(global_label "VDD-SPI"
 		(shape input)
-		(at 30.48 143.51 0)
+		(at 30.48 142.24 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2780,7 +2822,7 @@
 		)
 		(uuid "296822dc-70c9-4e7a-8d7f-8a8afab2f5e0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 41.7505 143.51 0)
+			(at 41.7505 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3032,6 +3074,30 @@
 			)
 		)
 	)
+	(global_label "WSENSE"
+		(shape output)
+		(at 97.79 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aefa348f-3992-45fc-a9c5-838c206d92a9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 108.2741 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "DC_CAL"
 		(shape input)
 		(at 60.96 44.45 0)
@@ -3045,6 +3111,30 @@
 		(uuid "afeb29ad-f3d6-4470-9b55-2668a324e0a0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 70.8395 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "USENSE"
+		(shape output)
+		(at 97.79 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c0e294da-52e6-472c-9e33-73e3be812883")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 108.1532 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3128,6 +3218,30 @@
 			)
 		)
 	)
+	(global_label "VSENSE"
+		(shape output)
+		(at 97.79 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cfb2cac1-6554-4a11-b3a7-7a96ae74ff56")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 107.9113 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "INH_B"
 		(shape input)
 		(at 104.14 31.75 0)
@@ -3149,6 +3263,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "PVDDSENSE"
+		(shape output)
+		(at 97.79 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f43acf06-873a-4d36-aed1-e2900048d91c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.7213 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -4290,6 +4428,91 @@
 			(project "drv8303PCB"
 				(path "/4c7a03ec-88d6-4539-b763-a1ce2e9b4c07/ce5fc66c-40b6-4304-9072-fc497c1c2977"
 					(reference "gpios1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 81.28 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9bf2c8ae-1054-4e0e-ab55-0186b39287eb")
+		(property "Reference" "sense1"
+			(at 83.82 55.118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "conn-sense-1x4"
+			(at 84.328 57.404 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+			(at 81.28 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 81.28 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "57db537c-4af2-4301-8898-43ec00ece68a")
+		)
+		(pin "1"
+			(uuid "86d341c0-8e9b-4439-b29a-cd97ea9e2109")
+		)
+		(pin "4"
+			(uuid "8d676e75-ec17-45fd-aa1f-0e1acf231619")
+		)
+		(pin "3"
+			(uuid "0c0f73f9-9845-44ed-8e69-cb51be96293e")
+		)
+		(instances
+			(project "drv8303PCB"
+				(path "/4c7a03ec-88d6-4539-b763-a1ce2e9b4c07/ce5fc66c-40b6-4304-9072-fc497c1c2977"
+					(reference "sense1")
 					(unit 1)
 				)
 			)
